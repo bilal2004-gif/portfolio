@@ -10,6 +10,10 @@ app.get('/check-syntax.js', (request, response) => {
   response.sendFile(path.join(__dirname, 'check-syntax.js'));
 });
 
+app.get('/port.js', (request, response) => {
+  response.sendFile(path.join(__dirname, 'port.js'));
+});
+
 app.get('/', (request, response) => {
   response.sendFile(path.join(publicDirectory, 'index.html'));
 });
