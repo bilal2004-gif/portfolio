@@ -670,12 +670,25 @@
 
         .project-orbit-name {
           z-index: 1;
-          width: 116px;
+          width: 128px;
           padding: 0 0.55rem;
           color: var(--text);
           font-size: 0.95rem;
           line-height: 1.15;
           text-align: center;
+          text-wrap: balance;
+          overflow-wrap: normal;
+        }
+
+        .project-orbit-name span {
+          display: block;
+        }
+
+        .project-orbit-name--long {
+          width: 132px;
+          font-size: 0.78rem;
+          line-height: 1.25;
+          letter-spacing: 0.04em;
         }
 
         .project-card:nth-child(2n) .project-orbit {
