@@ -1,7 +1,7 @@
 const { spawnSync } = require('node:child_process');
 const path = require('node:path');
 
-const filesToCheck = ['port.js', 'react.js'];
+const filesToCheck = ['index.js', 'port.js'];
 let hasErrors = false;
 
 for (const file of filesToCheck) {
