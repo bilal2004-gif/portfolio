@@ -170,7 +170,64 @@
             <h2>Selected work</h2>
           </div>
 
-          <div id="projects-root"></div>
+          <div id="projects-root">
+            <div class="project-filters" aria-label="Filter projects">
+              <button class="filter-btn active" type="button" data-filter="All" aria-pressed="true">All</button>
+              <button class="filter-btn" type="button" data-filter="HTML" aria-pressed="false">HTML</button>
+              <button class="filter-btn" type="button" data-filter="CSS" aria-pressed="false">CSS</button>
+              <button class="filter-btn" type="button" data-filter="JS" aria-pressed="false">JS</button>
+              <button class="filter-btn" type="button" data-filter="UI/UX" aria-pressed="false">UI/UX</button>
+              <button class="filter-btn" type="button" data-filter="Responsive" aria-pressed="false">Responsive</button>
+              <button class="filter-btn" type="button" data-filter="Bootstrap" aria-pressed="false">Bootstrap</button>
+              <button class="filter-btn" type="button" data-filter="React" aria-pressed="false">React</button>
+              <button class="filter-btn" type="button" data-filter="Charts" aria-pressed="false">Charts</button>
+              <button class="filter-btn" type="button" data-filter="Design" aria-pressed="false">Design</button>
+            </div>
+
+            <div class="projects-grid">
+              <article class="project-card" data-tags="HTML,CSS,JS">
+                <div class="project-thumb project-orbit" aria-label="Personal Portfolio project orbit">
+                  <div class="project-orbit-ring" aria-hidden="true"></div>
+                  <strong class="project-orbit-name">Personal Portfolio</strong>
+                </div>
+                <h3>Personal Portfolio</h3>
+                <p>A clean portfolio website built to showcase skills, projects, and professional background.</p>
+                <div class="tags">
+                  <span>HTML</span>
+                  <span>CSS</span>
+                  <span>JS</span>
+                </div>
+              </article>
+
+              <article class="project-card" data-tags="UI/UX,Responsive,Bootstrap">
+                <div class="project-thumb project-orbit" aria-label="Shop Landing Page project orbit">
+                  <div class="project-orbit-ring" aria-hidden="true"></div>
+                  <strong class="project-orbit-name">Shop Landing Page</strong>
+                </div>
+                <h3>Shop Landing Page</h3>
+                <p>A product-focused responsive landing page designed to improve conversions and user engagement.</p>
+                <div class="tags">
+                  <span>UI/UX</span>
+                  <span>Responsive</span>
+                  <span>Bootstrap</span>
+                </div>
+              </article>
+
+              <article class="project-card" data-tags="React,Charts,Design">
+                <div class="project-thumb project-orbit" aria-label="Admin Dashboard project orbit">
+                  <div class="project-orbit-ring" aria-hidden="true"></div>
+                  <strong class="project-orbit-name">Admin Dashboard</strong>
+                </div>
+                <h3>Admin Dashboard</h3>
+                <p>A dashboard interface for managing data, statistics, and system tasks with a modern visual layout.</p>
+                <div class="tags">
+                  <span>React</span>
+                  <span>Charts</span>
+                  <span>Design</span>
+                </div>
+              </article>
+            </div>
+          </div>
         </div>
       </section>
 
